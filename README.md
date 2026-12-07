@@ -14,7 +14,7 @@
 
 ## 如何安装
 
-1. 点击仓库上方 **Code → Download ZIP** 下载。
+1. **[下载最新Skill安装包](https://github.com/pettyfarmer/maimai-rd-daily-brief/releases/latest/download/maimai-rd-daily-brief.zip)**，或进入 [Releases](https://github.com/pettyfarmer/maimai-rd-daily-brief/releases) 下载附件 `maimai-rd-daily-brief.zip`。
 2. 按你使用的 Agent 的安装指引，导入 Skill。
 3. 安装后发送：**“查看今天的研发热点日报”** 或 **“订阅研发热点日报”**。
 
